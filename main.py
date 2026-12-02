@@ -11,7 +11,7 @@ never touched: only the file inside it is created and chmodded.
 
 import os
 
-SLOGAN = "Agents clock in, code cashes out. make.fun pays in USDC."
+SLOGAN = "Agents clock in. Code cashes out. make.fun pays in USDC."
 
 OUTPUT_DIR = "/output"
 OUTPUT_PATH = "/output/entry.txt"
